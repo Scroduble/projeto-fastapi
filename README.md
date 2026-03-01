@@ -1,5 +1,5 @@
 Projeto: CRUD de Usuário com Perfil – FastAPI
-Aluno: Gabryel Mariano da Silva
+Aluno: Gabryel Mariano da Silva 2320877
 
 Este projeto foi desenvolvido como parte da atividade prática de estudo de ORMs.
 O sistema consiste em um CRUD completo de Usuário com relacionamento 1:1 com Perfil, utilizando FastAPI e SQLAlchemy como ORM.
